@@ -1,0 +1,6 @@
+{
+  "name": "A Letter From Me — Birthday Keepsake",
+  "description": "An intimate interactive digital birthday love letter with a blush-pink envelope, champagne-gold wax seal, and handwritten typewriter reveal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
